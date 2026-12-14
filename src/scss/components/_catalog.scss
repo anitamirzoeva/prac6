@@ -1,0 +1,84 @@
+@use '../variables' as v;
+@use '../mixins' as m;
+.catalog {
+  margin: 8px 0 24px;
+}
+.catalog__title {
+  font-size: 1rem;
+  font-weight: 400;
+  letter-spacing: -0.015em;
+  color: #68696e;
+  text-transform: uppercase;
+  background: linear-gradient(90deg, #f8f8f8, white);
+  border-top: 1px solid v.$line;
+  margin: 0 0 16px;
+  padding: 16px var(--gap);
+}
+.catalog .swiper {
+  padding: 0 var(--gap) 40px;
+  --swiper-pagination-color: #979797;
+  --swiper-pagination-bullet-size: 12px;
+  --swiper-pagination-bullet-inactive-color: #ddd;
+  --swiper-pagination-bullet-inactive-opacity: 1;
+}
+.catalog .swiper-slide {
+  width: 240px;
+  height: auto;
+}
+.catalog--prices .swiper-slide {
+  width: 260px;
+}
+.catalog .more {
+  display: none;
+}
+@include m.tablet {
+  .catalog {
+    margin-bottom: 32px;
+  }
+  .catalog__title {
+    margin-bottom: 24px;
+  }
+  .catalog .swiper {
+    padding: 0 var(--gap);
+  }
+  .catalog .swiper-wrapper {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 16px 24px;
+  }
+  .catalog .swiper-slide {
+    width: auto;
+  }
+  .catalog .more {
+    display: inline-flex;
+    margin: 24px 0 0 calc(var(--gap) + 8px);
+  }
+  .catalog:not(.catalog--open) .swiper-slide:nth-child(n + 7),
+  .catalog--devices:not(.catalog--open) .swiper-slide:nth-child(n + 4) {
+    display: none;
+  }
+  .catalog--prices .swiper-wrapper {
+    display: block;
+    background: white;
+    border-radius: 6px;
+  }
+  .catalog--prices .swiper-slide:last-child .rate {
+    border: 0;
+  }
+  .catalog .swiper-pagination {
+    display: none;
+  }
+}
+@media (min-width: 1120px) {
+  .catalog .swiper-wrapper {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    column-gap: 32px;
+  }
+  .catalog--brands:not(.catalog--open) .swiper-slide:nth-child(-n + 8),
+  .catalog--devices:not(.catalog--open) .swiper-slide:nth-child(4) {
+    display: block;
+  }
+  .site--5 {
+    max-width: 1120px;
+  }
+}

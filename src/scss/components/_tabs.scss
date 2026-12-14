@@ -1,0 +1,27 @@
+@use '../variables' as v;
+@use '../mixins' as m;
+.tabs {
+  display: flex;
+  overflow-x: auto;
+  scrollbar-width: none;
+  padding: 0 var(--gap);
+  margin: 24px 0;
+}
+.tabs__item {
+  white-space: nowrap;
+  letter-spacing: -0.02em;
+  color: #68696e;
+  border: 2px solid transparent;
+  border-radius: 6px;
+  padding: 6px 14px;
+}
+.tabs__item[aria-pressed='true'] {
+  background: white;
+  border-color: #b8ffec;
+}
+@media (min-width: 1120px) {
+  .tabs {
+    flex-wrap: wrap;
+    margin: 8px 0 14px;
+  }
+}

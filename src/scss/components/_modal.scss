@@ -1,0 +1,54 @@
+@use '../variables' as v;
+@use '../mixins' as m;
+.modal {
+  border: 0;
+  padding: 24px 0;
+  margin: 0 0 0 auto;
+  width: min(440px, 100%);
+  height: 100%;
+  max-height: none;
+  max-width: 100%;
+  box-shadow: -12px 0 48px #13204733;
+  color: inherit;
+}
+.modal::backdrop {
+  background: #fffd;
+}
+.modal .icon {
+  margin: 0 var(--gap) 28px;
+}
+.modal .title {
+  font-size: 1.5rem;
+}
+.modal__content {
+  margin: 20px var(--gap);
+  overflow-wrap: anywhere;
+}
+.modal form {
+  display: grid;
+  gap: 16px;
+}
+.modal input,
+.modal textarea {
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  width: 100%;
+  min-width: 0;
+  padding: 12px;
+}
+.modal p {
+  font-size: 0.875rem;
+  color: #68696e;
+  margin: 0;
+}
+.modal a {
+  color: #bb1749;
+}
+.modal .pill {
+  justify-self: end;
+}
+.modal__result {
+  display: block;
+  padding: 10px 0;
+  text-align: left;
+}

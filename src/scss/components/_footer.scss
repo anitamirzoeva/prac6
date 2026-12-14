@@ -1,0 +1,26 @@
+@use '../variables' as v;
+@use '../mixins' as m;
+.footer {
+  border-top: 1px solid v.$line;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  padding: 24px var(--gap);
+  color: #68696e;
+  text-align: center;
+  font-size: 0.875rem;
+}
+@include m.tablet {
+  .footer {
+    flex-direction: row;
+    align-items: flex-start;
+    justify-content: space-between;
+  }
+  .footer span {
+    width: 32%;
+    text-align: left;
+  }
+  .footer span:last-child {
+    text-align: right;
+  }
+}

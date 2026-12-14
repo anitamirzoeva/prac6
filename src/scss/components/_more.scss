@@ -1,0 +1,21 @@
+@use '../variables' as v;
+@use '../mixins' as m;
+.more {
+  display: inline-flex;
+  align-items: center;
+  gap: 16px;
+  margin: 12px 0 0 9px;
+}
+.more:before {
+  content: '';
+  width: 7px;
+  height: 11px;
+  background:
+    linear-gradient(45deg, transparent 36%, #22cfae 36% 62%, transparent 62%) left top/50% 50%
+      repeat-y,
+    linear-gradient(-45deg, transparent 36%, #22cfae 36% 62%, transparent 62%) right top/50% 50%
+      repeat-y;
+}
+.more[aria-expanded='true']:before {
+  transform: rotate(180deg);
+}

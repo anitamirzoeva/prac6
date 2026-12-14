@@ -1,0 +1,33 @@
+@use 'components/site';
+@use 'components/icon';
+@use 'components/top';
+@use 'components/menu';
+@use 'components/intro';
+@use 'components/title';
+@use 'components/tabs';
+@use 'components/more';
+@use 'components/catalog';
+@use 'components/card';
+@use 'components/rate';
+@use 'components/pill';
+@use 'components/offer';
+@use 'components/footer';
+@use 'components/modal';
+@font-face {
+  font-family: 'TT Lakes';
+  src: url('../assets/fonts/TTLakes-Regular.woff') format('woff');
+  font-weight: 400;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'TT Lakes';
+  src: url('../assets/fonts/TTLakes-Medium.woff') format('woff');
+  font-weight: 500;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'TT Lakes';
+  src: url('../assets/fonts/TTLakes-Bold.woff') format('woff');
+  font-weight: 700;
+  font-display: swap;
+}

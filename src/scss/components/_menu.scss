@@ -1,0 +1,78 @@
+@use '../variables' as v;
+@use '../mixins' as m;
+.menu {
+  display: none;
+  position: fixed;
+  inset: 0 auto 0 0;
+  background: white;
+  z-index: 4;
+  width: 320px;
+  max-width: 100%;
+  padding: 18px 24px 28px;
+  overflow: auto;
+  box-shadow: 16px 0 52px #0e185033;
+  flex-direction: column;
+}
+.site--open .menu {
+  display: flex;
+}
+.menu__head,
+.menu__contacts,
+.menu__languages {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+.menu__head .icon--search {
+  margin-left: auto;
+}
+.menu__links {
+  display: flex;
+  flex-direction: column;
+  gap: clamp(16px, 3.8vh, 32px);
+  margin: clamp(22px, 5vh, 48px) 0 32px;
+}
+.menu__link {
+  position: relative;
+}
+.menu__link:first-child,
+.menu__link:hover,
+.menu__languages [aria-pressed='true'] {
+  color: #74757a;
+}
+.menu__link:first-child:before,
+.menu__link:hover:before {
+  content: '';
+  position: absolute;
+  left: -24px;
+  top: -4px;
+  width: 4px;
+  height: 32px;
+  background: v.$mint;
+  border-radius: 0 6px 6px 0;
+}
+.menu__bottom {
+  margin-top: auto;
+  display: grid;
+  gap: 12px;
+}
+.menu__phone {
+  font-weight: bold;
+  font-size: 1.5rem;
+  letter-spacing: -0.04em;
+}
+.menu__languages {
+  gap: 8px;
+  margin-top: clamp(0px, 5vh - 26px, 32px);
+}
+@include m.desktop {
+  .site--6 .menu {
+    position: sticky;
+    display: flex;
+    height: 100vh;
+    box-shadow: none;
+  }
+  .site--6 .menu__head .icon--close {
+    display: none;
+  }
+}

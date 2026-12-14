@@ -1,0 +1,57 @@
+@use '../variables' as v;
+@use '../mixins' as m;
+.card {
+  height: 72px;
+  background: white;
+  border-radius: 6px;
+  border: 1px solid #eaeaea;
+  display: flex;
+  align-items: center;
+  padding: 16px;
+  overflow: hidden;
+}
+.card:after {
+  content: '›';
+  font: 1.7rem/34px Arial;
+  color: v.$pink;
+  border: 2px solid;
+  border-radius: 50%;
+  text-align: center;
+  flex: none;
+  margin-left: auto;
+  width: 36px;
+  height: 36px;
+}
+.card__brand {
+  flex: none;
+  max-width: 65%;
+}
+.card__brand--viewsonic {
+  height: auto;
+  aspect-ratio: 130 / 32;
+}
+.card__brand--apple,
+.card__brand--hp {
+  width: 44px;
+  height: 44px;
+}
+.card__brand--bosch {
+  width: 32px;
+  height: 32px;
+}
+.card__bosch {
+  color: #e20016;
+  font: 900 1.12rem Arial;
+  margin-left: 4px;
+}
+.card__brand--sony,
+.card__brand--acer {
+  width: 90px;
+}
+.catalog--devices .card {
+  height: 160px;
+  align-items: flex-start;
+}
+.catalog--devices .card:after {
+  align-self: flex-end;
+}

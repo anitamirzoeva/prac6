@@ -1,0 +1,14 @@
+@use '../variables' as v;
+@use '../mixins' as m;
+.icon {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: v.$pink;
+  display: inline-grid;
+  place-items: center;
+  flex: none;
+}
+.icon:hover {
+  filter: saturate(1.5) brightness(0.8);
+}

@@ -1,0 +1,58 @@
+@use '../variables' as v;
+@use '../mixins' as m;
+.top,
+.top__services,
+.top__contacts {
+  align-items: center;
+  gap: 16px;
+}
+.top {
+  display: flex;
+  padding: 0 var(--gap);
+  height: 88px;
+  background: white;
+  border-bottom: 1px solid v.$line;
+}
+.top__contacts {
+  display: none;
+}
+.top__services {
+  display: flex;
+  margin-left: auto;
+}
+.top__services:before {
+  content: '';
+  height: 32px;
+  width: 2px;
+  background: #eaeaea;
+}
+@media (max-width: 350px) {
+  .top,
+  .top__services {
+    gap: 12px;
+  }
+}
+@include m.tablet {
+  .top__contacts {
+    margin-left: auto;
+    display: flex;
+  }
+  .top__services {
+    margin-left: 4px;
+  }
+  .top > img {
+    padding-left: 20px;
+    border-left: 2px solid #eee;
+    width: 120px;
+  }
+}
+@media (min-width: 1120px) {
+  .site--3 .top {
+    display: none;
+  }
+}
+@include m.desktop {
+  .top {
+    display: none;
+  }
+}

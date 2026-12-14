@@ -1,0 +1,20 @@
+@use '../variables' as v;
+@use '../mixins' as m;
+.title {
+  margin: 0;
+  position: relative;
+  padding-left: var(--gap);
+  letter-spacing: -0.04em;
+  font-size: 1.75rem;
+  line-height: 2.5rem;
+}
+.title:before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 4px;
+  height: 40px;
+  background: v.$mint;
+  border-radius: 0 6px 6px 0;
+}
