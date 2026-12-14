@@ -1,0 +1,29 @@
+{
+  "name": "prac6",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build && node tools/offline.js",
+    "preview": "vite preview",
+    "format": "prettier --write ."
+  },
+  "devDependencies": {
+    "autoprefixer": "^10.7.1",
+    "postcss": "^8.5.35",
+    "postcss-sort-media-queries": "^6.7.2",
+    "prettier": "^3.10.3",
+    "sass": "^1.109.0",
+    "sharp": "^0.35.6",
+    "svgo": "^4.1.0",
+    "swiper": "^12.2.0",
+    "vite": "^7.3.8",
+    "vite-plugin-image-optimizer": "^2.0.3"
+  },
+  "browserslist": [
+    "defaults",
+    "Safari >= 9",
+    "iOS >= 9"
+  ]
+}
+
